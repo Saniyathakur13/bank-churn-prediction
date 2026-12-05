@@ -21,7 +21,7 @@ import {
 } from "@/lib/csvUtils";
 
 // Direct API calls - bypassing the problematic apiService.ts import
-const API_BASE_URL = "http://localhost:5000";
+const API_BASE_URL = "https://bank-churn-prediction-sam8.onrender.com/";
 
 const apiService = {
   async predictChurn(csvData: Array<Record<string, unknown>>) {
