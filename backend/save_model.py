@@ -87,6 +87,6 @@ example_output['Prediction'] = [
     'Not Churn' if pred == 0 else 'Churn'
     for pred in pipeline.predict(example_input)
 ]
-example_output.to_csv('backend/example_output.csv', index=False)
+example_output.to_csv('example_output.csv', index=False)
 
 print("✅ Model training complete. Model and examples saved in backend/")
