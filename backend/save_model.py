@@ -74,7 +74,7 @@ pipeline.fit(X, y)
 # -----------------------------
 # Save trained model
 # -----------------------------
-joblib.dump(pipeline, 'backend/model.pkl')
+joblib.dump(pipeline, 'model.pkl')
 
 # -----------------------------
 # Save example input/output
