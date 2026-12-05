@@ -10,7 +10,8 @@ import joblib
 # -----------------------------
 # Load and preprocess data
 # -----------------------------
-data = pd.read_csv('../input/credit-card-customers/BankChurners.csv')
+data = pd.read_csv('output_predictions.csv')
+
 
 # Rename columns
 old_names = data.columns
