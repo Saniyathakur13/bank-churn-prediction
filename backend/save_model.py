@@ -80,7 +80,7 @@ joblib.dump(pipeline, 'model.pkl')
 # Save example input/output
 # -----------------------------
 example_input = X.head(5)
-example_input.to_csv('backend/example_input.csv', index=False)
+example_input.to_csv('example_input.csv', index=False)
 
 example_output = example_input.copy()
 example_output['Prediction'] = [
